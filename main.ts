@@ -1,4 +1,4 @@
-// One Line for 2027: Bitcoin and AI.
+// Finisher: One Line for 2027: Bitcoin and AI.
 // Honest, hedged, falsifiable: a BTC closing range for end-2027
 // plus a concrete claim about how AI agents will actually trade —
 // real orders, but under capped keys and human kill-switches.
